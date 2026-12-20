@@ -1,5 +1,6 @@
-services:
+name: mlops-customer-churn
 
+services:
   data_science:
     container_name: 'DataScience'
     build:
